@@ -1,0 +1,6 @@
+{
+  "name": "Arca Golden's Generation",
+  "description": "Platform Perlindungan & Otentikasi Hak Milik Emas Fisik ERC-721 terintegrasi dengan Gateway Enkripsi IPFS Pinata & Node Jaringan Ethereum RPC Terdistribusi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
